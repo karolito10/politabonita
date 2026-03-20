@@ -1,0 +1,43 @@
+body{
+    margin: 0;
+    font-family: Arial;
+    background-image: url("fondo.jpg"); /* tu imagen */
+    background-size: cover;
+    background-position: center;
+}
+
+.contenedor{
+    text-align: center;
+    background-color: rgba(255,255,255,0.8);
+    margin: 100px auto;
+    padding: 30px;
+    width: 300px;
+    border-radius: 15px;
+    transition: transform 0.3s;
+}
+
+.contenedor:hover{
+    transform: scale(1.05);
+}
+
+.boton{
+    display: block;
+    margin: 10px;
+    padding: 10px;
+    background-color: pink;
+    color: black;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: all 0.3s;
+}
+
+.boton:hover{
+    transform: scale(1.1);
+    background-color: hotpink;
+}
+
+.carta{
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
